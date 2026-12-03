@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-18T00:29:30.799301+00:00",
+  "generated_at": "2026-12-03T19:18:07.650630+00:00",
   "offers": [
     {
       "key": "aws free tier|aws free tier new account credits",
@@ -214,15 +214,15 @@
       "key": "cohere (trial key)|trial api key",
       "provider": "Cohere (trial key)",
       "url": "https://cohere.com/pricing",
-      "ts": "2026-11-18T00:29:30.799301+00:00",
+      "ts": "2026-12-03T19:18:07.650630+00:00",
       "offer": "Trial API key",
-      "what_free": "API calls made from a Trial API key",
-      "offer_type": "timed-trial",
+      "what_free": "API calls",
+      "offer_type": "quota",
       "card_required": null,
       "auto_charge": null,
-      "quota": null,
+      "quota": "rate limited",
       "expiry": null,
-      "quote": "API calls made from a Trial API key are free.",
+      "quote": "API calls made from a Trial API key are free. However, trial keys are rate limited and are not permitted to be used for production or commercial purposes.",
       "confidence": "high",
       "verified_quote": true
     },

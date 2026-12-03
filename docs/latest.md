@@ -1,9 +1,9 @@
-# Free AI Pool — verified daily brief (2026-11-18)
+# Free AI Pool — verified daily brief (2026-12-03)
 
-_Generated 2026-11-18T00:29:30.626614+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
+_Generated 2026-12-03T19:18:07.587293+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
 
 ## Today in one line
-**11 models answer for $0 right now** across 6/6 live catalogs (1700 models scanned). 0 newly free, 0 gone since the last run.
+**13 models answer for $0 right now** across 6/6 live catalogs (1709 models scanned). 2 newly free, 0 gone since the last run.
 
 ## Usable now (verified by live probe)
 
@@ -13,24 +13,31 @@ _Generated 2026-11-18T00:29:30.626614+00:00 · schema 1.0 · free-tier intellige
 | `cohere/north-mini-code:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `dots-studio/dots-3-note-preview:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `inclusionai/ling-3.2-flash:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
+| `liquid/lfm-3-1.7b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3.5-lightning:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3.5-super-vl:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `openrouter/free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
-| `particle-ai/particle-1:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `recursive/flint-v1.0:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
+| `recursive/flint-v1.1:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
+| `~recursive/flint-latest:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 
 ## What to do about it
 
-- NEEDS_SIGNUP: free signup, no card needed -> instant access to 23 free models
-- NEEDS_KEY: add NOUS_API_KEY / APINEX_API_KEY to hermes .env -> 4 catalog-confirmed free models
+- NEEDS_SIGNUP: free signup, no card needed -> instant access to 24 free models
+- NEEDS_KEY: add NOUS_API_KEY / APINEX_API_KEY to hermes .env -> 5 catalog-confirmed free models
 - BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead
 - AT_CAPACITY: at capacity right now (3) - free but queued/429
 
+## Newly free since the last run
+
+- `OpenRouter|recursive/flint-v1.1:free`
+- `OpenRouter|~recursive/flint-latest:free`
+
 ## Free but at capacity right now
 
-- `liquid/lfm-3-1.7b:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
+- `particle-ai/particle-1:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-26b-a4b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-31b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 
@@ -48,6 +55,7 @@ _Generated 2026-11-18T00:29:30.626614+00:00 · schema 1.0 · free-tier intellige
 | 2026-11-15 | 53 | 13 |
 | 2026-11-16 | 53 | 14 |
 | 2026-11-17 | 56 | 11 |
+| 2026-11-18 | 56 | 11 |
 
 ## Method (why this is not just a listings site)
 

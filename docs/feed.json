@@ -1,22 +1,23 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-11-18T00:29:30.626614+00:00",
-  "period": "2026-11-18",
+  "generated_at": "2026-12-03T19:18:07.587293+00:00",
+  "period": "2026-12-03",
   "summary": {
     "providers_ok": 6,
     "providers_total": 6,
-    "catalog_models": 1700,
-    "free_now": 56,
-    "usable_now": 11,
+    "catalog_models": 1709,
+    "free_now": 50,
+    "usable_now": 13,
     "tally": {
-      "WORKING": 11,
+      "WORKING": 13,
       "BLOCKED": 3,
       "AT_CAPACITY": 3,
-      "NEEDS_KEY": 4,
-      "NEW": 12,
-      "NEEDS_SIGNUP": 23
+      "NEEDS_KEY": 5,
+      "NEW": 16,
+      "NEEDS_SIGNUP": 24,
+      "IGNORED": 1
     },
-    "new_since_last": 0,
+    "new_since_last": 2,
     "gone_since_last": 0,
     "degraded_snapshot": false
   },
@@ -30,37 +31,37 @@
     },
     {
       "provider": "NVIDIA NIM",
-      "status": "ok (32 models, 0 free)",
-      "models": 32,
+      "status": "ok (31 models, 0 free)",
+      "models": 31,
       "free": 0,
       "ok": true
     },
     {
       "provider": "Nous Portal",
-      "status": "ok (410 models, 4 free)",
-      "models": 410,
-      "free": 4,
+      "status": "ok (413 models, 2 free)",
+      "models": 413,
+      "free": 2,
       "ok": true
     },
     {
       "provider": "OpenRouter",
-      "status": "ok (478 models, 17 free)",
-      "models": 478,
-      "free": 17,
+      "status": "ok (468 models, 15 free)",
+      "models": 468,
+      "free": 15,
       "ok": true
     },
     {
       "provider": "Vercel AI Gateway",
-      "status": "ok (516 models, 6 free)",
-      "models": 516,
-      "free": 6,
+      "status": "ok (528 models, 5 free)",
+      "models": 528,
+      "free": 5,
       "ok": true
     },
     {
       "provider": "Zenmux",
-      "status": "ok (219 models, 6 free)",
-      "models": 219,
-      "free": 6,
+      "status": "ok (224 models, 5 free)",
+      "models": 224,
+      "free": 5,
       "ok": true
     }
   ],
@@ -104,6 +105,16 @@
       "out_per_1m": 0.0,
       "context": 1048576,
       "first_seen": "2026-11-14T23:19:51.286717+00:00"
+    },
+    {
+      "model": "liquid/lfm-3-1.7b:free",
+      "provider": "OpenRouter",
+      "tier": "WORKING",
+      "evidence": "live turn ok, reply='OK'",
+      "in_per_1m": 0.0,
+      "out_per_1m": 0.0,
+      "context": 262144,
+      "first_seen": "2026-11-14T23:19:51.305726+00:00"
     },
     {
       "model": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
@@ -156,16 +167,6 @@
       "first_seen": "2026-11-14T23:19:51.415114+00:00"
     },
     {
-      "model": "particle-ai/particle-1:free",
-      "provider": "OpenRouter",
-      "tier": "WORKING",
-      "evidence": "live turn ok, reply='OK'",
-      "in_per_1m": 0.0,
-      "out_per_1m": 0.0,
-      "context": 1048576,
-      "first_seen": "2026-11-14T23:19:51.313802+00:00"
-    },
-    {
       "model": "recursive/flint-v1.0:free",
       "provider": "OpenRouter",
       "tier": "WORKING",
@@ -174,18 +175,38 @@
       "out_per_1m": 0.0,
       "context": 262144,
       "first_seen": "2026-11-14T23:19:51.321777+00:00"
+    },
+    {
+      "model": "recursive/flint-v1.1:free",
+      "provider": "OpenRouter",
+      "tier": "WORKING",
+      "evidence": "live turn ok, reply='OK'",
+      "in_per_1m": 0.0,
+      "out_per_1m": 0.0,
+      "context": 262144,
+      "first_seen": "2026-12-03T09:50:50.660479+00:00"
+    },
+    {
+      "model": "~recursive/flint-latest:free",
+      "provider": "OpenRouter",
+      "tier": "WORKING",
+      "evidence": "live turn ok, reply='OK'",
+      "in_per_1m": 0.0,
+      "out_per_1m": 0.0,
+      "context": 262144,
+      "first_seen": "2026-12-03T09:50:50.475458+00:00"
     }
   ],
   "at_capacity": [
     {
-      "model": "liquid/lfm-3-1.7b:free",
+      "model": "particle-ai/particle-1:free",
       "provider": "OpenRouter",
       "tier": "AT_CAPACITY",
       "evidence": "HTTP 429 (rate/capacity, not dead)",
       "in_per_1m": 0.0,
       "out_per_1m": 0.0,
-      "context": 262144,
-      "first_seen": "2026-11-14T23:19:51.305726+00:00"
+      "context": 1048576,
+      "first_seen": "2026-11-14T23:19:51.313802+00:00"
     },
     {
       "model": "google/gemma-4-26b-a4b-it:free",
@@ -258,7 +279,7 @@
       "evidence": "catalog-confirmed free; needs account/key this tool does not hold",
       "in_per_1m": 0.0,
       "out_per_1m": 0.0,
-      "context": 262144,
+      "context": 256000,
       "first_seen": "2026-11-14T23:19:51.438125+00:00"
     },
     {
@@ -280,6 +301,16 @@
       "out_per_1m": 0.0,
       "context": 1048576,
       "first_seen": "2026-11-17T00:23:01.930611+00:00"
+    },
+    {
+      "model": "upstage/solar-mini-4-5:free",
+      "provider": "Nous Portal",
+      "tier": "NEEDS_KEY",
+      "evidence": "catalog-confirmed free; needs account/key this tool does not hold",
+      "in_per_1m": 0.0,
+      "out_per_1m": 0.0,
+      "context": 524288,
+      "first_seen": "2026-12-03T19:16:23.802450+00:00"
     }
   ],
   "needs_signup": [
@@ -512,15 +543,28 @@
       "out_per_1m": null,
       "context": null,
       "first_seen": "2026-11-17T00:23:02.831872+00:00"
+    },
+    {
+      "model": "free/drex-v2.0",
+      "provider": "APInex",
+      "tier": "NEEDS_SIGNUP",
+      "evidence": "catalog-confirmed free; needs account/key this tool does not hold",
+      "in_per_1m": null,
+      "out_per_1m": null,
+      "context": null,
+      "first_seen": "2026-12-03T09:51:00.847611+00:00"
     }
   ],
   "changes": {
-    "new": [],
+    "new": [
+      "OpenRouter|recursive/flint-v1.1:free",
+      "OpenRouter|~recursive/flint-latest:free"
+    ],
     "gone": []
   },
   "actions": [
-    "NEEDS_SIGNUP: free signup, no card needed -> instant access to 23 free models",
-    "NEEDS_KEY: add NOUS_API_KEY / APINEX_API_KEY to hermes .env -> 4 catalog-confirmed free models",
+    "NEEDS_SIGNUP: free signup, no card needed -> instant access to 24 free models",
+    "NEEDS_KEY: add NOUS_API_KEY / APINEX_API_KEY to hermes .env -> 5 catalog-confirmed free models",
     "BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead",
     "AT_CAPACITY: at capacity right now (3) - free but queued/429"
   ],
@@ -542,6 +586,11 @@
     },
     {
       "date": "2026-11-17",
+      "free_total": 56,
+      "usable_total": 11
+    },
+    {
+      "date": "2026-11-18",
       "free_total": 56,
       "usable_total": 11
     }
