@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-03T19:18:07.650630+00:00",
+  "generated_at": "2026-12-04T18:33:30.643047+00:00",
   "offers": [
     {
       "key": "aws free tier|aws free tier new account credits",
@@ -623,7 +623,7 @@
     "Azure Free Account": "ok (0 offers verified, 0 dropped)",
     "Modal (serverless GPU credits)": "ok (0 offers verified, 0 dropped)",
     "Replicate": "ok (0 offers verified, 0 dropped)",
-    "Cohere (trial key)": "ok (1 offers verified, 0 dropped)",
+    "Cohere (trial key)": "ok (0 offers verified, 0 dropped)",
     "Groq (free tier)": "ok (0 offers verified, 0 dropped)",
     "Cerebras Cloud": "ok (0 offers verified, 0 dropped)",
     "Hugging Face (Spaces CPU)": "ok (0 offers verified, 0 dropped)"

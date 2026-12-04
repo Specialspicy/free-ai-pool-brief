@@ -1,9 +1,9 @@
-# Free AI Pool — verified daily brief (2026-12-03)
+# Free AI Pool — verified daily brief (2026-12-04)
 
-_Generated 2026-12-03T19:18:07.587293+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
+_Generated 2026-12-04T18:33:30.609294+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
 
 ## Today in one line
-**13 models answer for $0 right now** across 6/6 live catalogs (1709 models scanned). 2 newly free, 0 gone since the last run.
+**13 models answer for $0 right now** across 6/6 live catalogs (1722 models scanned). 1 newly free, 0 gone since the last run.
 
 ## Usable now (verified by live probe)
 
@@ -25,15 +25,14 @@ _Generated 2026-12-03T19:18:07.587293+00:00 · schema 1.0 · free-tier intellige
 
 ## What to do about it
 
-- NEEDS_SIGNUP: free signup, no card needed -> instant access to 24 free models
-- NEEDS_KEY: add NOUS_API_KEY / APINEX_API_KEY to hermes .env -> 5 catalog-confirmed free models
+- NEEDS_SIGNUP: free signup, no card needed -> 24 free models
+- NEEDS_SIGNUP: Nous Portal's standing free tier (`meituan/longcat-2.5:free`, `stepfun/step-3.7-flash:free`, `tencent/hy4-flash:free`, `upstage/solar-mini-4-5:free`) needs a Portal login - 50 RPM / 500K tokens/min, no published daily cap; prompts are trainable data by default (Privacy Mode is opt-in and does not cover upstream hosts)
 - BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead
 - AT_CAPACITY: at capacity right now (3) - free but queued/429
 
 ## Newly free since the last run
 
-- `OpenRouter|recursive/flint-v1.1:free`
-- `OpenRouter|~recursive/flint-latest:free`
+- `OpenRouter|nvidia/nemotron-3-ultra-550b-a55b:free`
 
 ## Free but at capacity right now
 
@@ -56,6 +55,8 @@ _Generated 2026-12-03T19:18:07.587293+00:00 · schema 1.0 · free-tier intellige
 | 2026-11-16 | 53 | 14 |
 | 2026-11-17 | 56 | 11 |
 | 2026-11-18 | 56 | 11 |
+| 2026-12-03 | 50 | 13 |
+| 2026-12-03 | 50 | 13 |
 
 ## Method (why this is not just a listings site)
 
