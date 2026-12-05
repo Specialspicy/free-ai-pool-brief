@@ -1,4 +1,4 @@
-# Free Compute — verified daily section (2026-12-04)
+# Free Compute — verified daily section (2026-12-05)
 
 | Provider | Offer | What's free | Card? | Auto-charge? | Quota / expiry |
 |---|---|---|---|---|---|
