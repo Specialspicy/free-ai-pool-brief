@@ -1,11 +1,11 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-05T18:40:13.463187+00:00",
-  "period": "2026-12-05",
+  "generated_at": "2026-12-06T18:44:35.596780+00:00",
+  "period": "2026-12-06",
   "summary": {
     "providers_ok": 6,
     "providers_total": 6,
-    "catalog_models": 1722,
+    "catalog_models": 1706,
     "free_now": 52,
     "usable_now": 15,
     "tally": {
@@ -16,7 +16,7 @@
       "NEW": 17,
       "IGNORED": 1
     },
-    "new_since_last": 1,
+    "new_since_last": 0,
     "gone_since_last": 0,
     "degraded_snapshot": false
   },
@@ -37,15 +37,15 @@
     },
     {
       "provider": "Nous Portal",
-      "status": "ok (412 models, 2 free)",
-      "models": 412,
+      "status": "ok (404 models, 2 free)",
+      "models": 404,
       "free": 2,
       "ok": true
     },
     {
       "provider": "OpenRouter",
-      "status": "ok (472 models, 16 free)",
-      "models": 472,
+      "status": "ok (464 models, 16 free)",
+      "models": 464,
       "free": 16,
       "ok": true
     },
@@ -574,9 +574,7 @@
     }
   ],
   "changes": {
-    "new": [
-      "OpenRouter|stealth/tinsel-alpha"
-    ],
+    "new": [],
     "gone": []
   },
   "actions": [
@@ -625,6 +623,11 @@
       "date": "2026-12-04",
       "free_total": 50,
       "usable_total": 13
+    },
+    {
+      "date": "2026-12-05",
+      "free_total": 52,
+      "usable_total": 15
     }
   ],
   "provenance": {

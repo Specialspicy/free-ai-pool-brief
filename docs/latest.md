@@ -1,9 +1,9 @@
-# Free AI Pool — verified daily brief (2026-12-05)
+# Free AI Pool — verified daily brief (2026-12-06)
 
-_Generated 2026-12-05T18:40:13.463187+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
+_Generated 2026-12-06T18:44:35.596780+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
 
 ## Today in one line
-**15 models answer for $0 right now** across 6/6 live catalogs (1722 models scanned). 1 newly free, 0 gone since the last run.
+**15 models answer for $0 right now** across 6/6 live catalogs (1706 models scanned). 0 newly free, 0 gone since the last run.
 
 ## Usable now (verified by live probe)
 
@@ -32,10 +32,6 @@ _Generated 2026-12-05T18:40:13.463187+00:00 · schema 1.0 · free-tier intellige
 - BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead
 - AT_CAPACITY: at capacity right now (2) - free but queued/429
 
-## Newly free since the last run
-
-- `OpenRouter|stealth/tinsel-alpha`
-
 ## Free but at capacity right now
 
 - `google/gemma-4-26b-a4b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
@@ -59,6 +55,7 @@ _Generated 2026-12-05T18:40:13.463187+00:00 · schema 1.0 · free-tier intellige
 | 2026-12-03 | 50 | 13 |
 | 2026-12-03 | 50 | 13 |
 | 2026-12-04 | 50 | 13 |
+| 2026-12-05 | 52 | 15 |
 
 ## Method (why this is not just a listings site)
 
