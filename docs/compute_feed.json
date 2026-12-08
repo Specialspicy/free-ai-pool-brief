@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T18:44:35.664994+00:00",
+  "generated_at": "2026-12-07T23:59:05.750790+00:00",
   "offers": [
     {
       "key": "aws free tier|aws free tier new account credits",
@@ -617,16 +617,16 @@
     "NVIDIA NIM free keys are per-account daily-token pools for prototyping — fine for a single developer, not a multi-tenant backend (see free-router lesson)."
   ],
   "page_status": {
-    "Oracle Cloud (OCI) Always Free": "ok (0 offers verified, 0 dropped)",
-    "AWS Free Tier": "ok (0 offers verified, 0 dropped)",
-    "Google Cloud Free Tier": "ok (0 offers verified, 0 dropped)",
-    "Azure Free Account": "ok (0 offers verified, 0 dropped)",
-    "Modal (serverless GPU credits)": "ok (0 offers verified, 0 dropped)",
-    "Replicate": "ok (0 offers verified, 0 dropped)",
-    "Cohere (trial key)": "ok (1 offers verified, 0 dropped)",
-    "Groq (free tier)": "ok (0 offers verified, 0 dropped)",
-    "Cerebras Cloud": "ok (0 offers verified, 0 dropped)",
-    "Hugging Face (Spaces CPU)": "ok (0 offers verified, 0 dropped)"
+    "Oracle Cloud (OCI) Always Free": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "AWS Free Tier": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Google Cloud Free Tier": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Azure Free Account": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Modal (serverless GPU credits)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Replicate": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Cohere (trial key)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Groq (free tier)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Cerebras Cloud": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
+    "Hugging Face (Spaces CPU)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made "
   },
   "anti_hallucination": "every offer carries a verbatim page quote, validated against the fetched text at extraction time; offers without a matching quote are dropped, never stored"
 }

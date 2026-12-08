@@ -1,19 +1,19 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-06T18:44:35.596780+00:00",
-  "period": "2026-12-06",
+  "generated_at": "2026-12-07T23:59:05.706497+00:00",
+  "period": "2026-12-07",
   "summary": {
     "providers_ok": 6,
     "providers_total": 6,
-    "catalog_models": 1706,
+    "catalog_models": 1720,
     "free_now": 52,
-    "usable_now": 15,
+    "usable_now": 14,
     "tally": {
-      "WORKING": 15,
+      "WORKING": 14,
       "BLOCKED": 3,
-      "AT_CAPACITY": 2,
+      "AT_CAPACITY": 3,
       "NEEDS_SIGNUP": 30,
-      "NEW": 17,
+      "NEW": 18,
       "IGNORED": 1
     },
     "new_since_last": 0,
@@ -37,29 +37,29 @@
     },
     {
       "provider": "Nous Portal",
-      "status": "ok (404 models, 2 free)",
-      "models": 404,
+      "status": "ok (410 models, 2 free)",
+      "models": 410,
       "free": 2,
       "ok": true
     },
     {
       "provider": "OpenRouter",
-      "status": "ok (464 models, 16 free)",
-      "models": 464,
-      "free": 16,
+      "status": "ok (470 models, 15 free)",
+      "models": 470,
+      "free": 15,
       "ok": true
     },
     {
       "provider": "Vercel AI Gateway",
-      "status": "ok (531 models, 6 free)",
+      "status": "ok (531 models, 7 free)",
       "models": 531,
-      "free": 6,
+      "free": 7,
       "ok": true
     },
     {
       "provider": "Zenmux",
-      "status": "ok (226 models, 5 free)",
-      "models": 226,
+      "status": "ok (228 models, 5 free)",
+      "models": 228,
       "free": 5,
       "ok": true
     }
@@ -166,16 +166,6 @@
       "first_seen": "2026-11-14T23:19:51.415114+00:00"
     },
     {
-      "model": "particle-ai/particle-1:free",
-      "provider": "OpenRouter",
-      "tier": "WORKING",
-      "evidence": "live turn ok, reply='OK'",
-      "in_per_1m": 0.0,
-      "out_per_1m": 0.0,
-      "context": 1048576,
-      "first_seen": "2026-11-14T23:19:51.313802+00:00"
-    },
-    {
       "model": "recursive/flint-v1.0:free",
       "provider": "OpenRouter",
       "tier": "WORKING",
@@ -217,6 +207,16 @@
     }
   ],
   "at_capacity": [
+    {
+      "model": "particle-ai/particle-1:free",
+      "provider": "OpenRouter",
+      "tier": "AT_CAPACITY",
+      "evidence": "HTTP 429 (rate/capacity, not dead)",
+      "in_per_1m": 0.0,
+      "out_per_1m": 0.0,
+      "context": 1048576,
+      "first_seen": "2026-11-14T23:19:51.313802+00:00"
+    },
     {
       "model": "google/gemma-4-26b-a4b-it:free",
       "provider": "OpenRouter",
@@ -581,7 +581,7 @@
     "NEEDS_SIGNUP: free signup, no card needed -> 24 free models",
     "NEEDS_SIGNUP: Nous Portal's standing free tier (`meituan/longcat-2.5:free`, `stealth/tinsel-alpha`, `stepfun/step-3.7-flash:free`, `tencent/hy4-flash:free`) needs a Portal login - 50 RPM / 500K tokens/min, no published daily cap; prompts are trainable data by default (Privacy Mode is opt-in and does not cover upstream hosts)",
     "BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead",
-    "AT_CAPACITY: at capacity right now (2) - free but queued/429"
+    "AT_CAPACITY: at capacity right now (3) - free but queued/429"
   ],
   "trend": [
     {
@@ -626,6 +626,11 @@
     },
     {
       "date": "2026-12-05",
+      "free_total": 52,
+      "usable_total": 15
+    },
+    {
+      "date": "2026-12-06",
       "free_total": 52,
       "usable_total": 15
     }
