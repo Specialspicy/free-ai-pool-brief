@@ -677,5 +677,54 @@
       "OpenRouter|thinkingmachines/inkling-2-small:free",
       "OpenRouter|~recursive/flint-latest:free"
     ]
+  },
+  {
+    "date": "2026-12-09",
+    "ts": "2026-12-09T01:06:10.104616+00:00",
+    "providers": {
+      "APInex": {
+        "models": 49,
+        "free": 23
+      },
+      "NVIDIA NIM": {
+        "models": 32,
+        "free": 0
+      },
+      "Nous Portal": {
+        "models": 414,
+        "free": 1
+      },
+      "OpenRouter": {
+        "models": 476,
+        "free": 15
+      },
+      "Vercel AI Gateway": {
+        "models": 532,
+        "free": 7
+      },
+      "Zenmux": {
+        "models": 229,
+        "free": 5
+      }
+    },
+    "free_total": 51,
+    "usable_total": 6,
+    "tally": {
+      "WORKING": 6,
+      "BLOCKED": 1,
+      "DEAD": 15,
+      "NEEDS_SIGNUP": 30,
+      "NEW": 19
+    },
+    "degraded": false,
+    "free_keys": [
+      "OpenRouter|baidu/ernie-5.5-flash-preview:free",
+      "OpenRouter|cohere/north-mini-code:free",
+      "OpenRouter|dots-studio/dots-3-note-preview:free",
+      "OpenRouter|inclusionai/ling-3.2-flash:free",
+      "OpenRouter|recursive/flint-v1.0:free",
+      "OpenRouter|stealth/tinsel-alpha",
+      "OpenRouter|thinkingmachines/inkling-2-small:free"
+    ]
   }
 ]

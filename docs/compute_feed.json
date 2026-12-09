@@ -1,6 +1,6 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-07T23:59:05.750790+00:00",
+  "generated_at": "2026-12-09T01:06:10.161120+00:00",
   "offers": [
     {
       "key": "aws free tier|aws free tier new account credits",
@@ -617,16 +617,16 @@
     "NVIDIA NIM free keys are per-account daily-token pools for prototyping — fine for a single developer, not a multi-tenant backend (see free-router lesson)."
   ],
   "page_status": {
-    "Oracle Cloud (OCI) Always Free": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "AWS Free Tier": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Google Cloud Free Tier": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Azure Free Account": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Modal (serverless GPU credits)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Replicate": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Cohere (trial key)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Groq (free tier)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Cerebras Cloud": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made ",
-    "Hugging Face (Spaces CPU)": "extract failed: URLError: <urlopen error [WinError 10061] No connection could be made "
+    "Oracle Cloud (OCI) Always Free": "fetch failed: URLError",
+    "AWS Free Tier": "fetch failed: URLError",
+    "Google Cloud Free Tier": "fetch failed: URLError",
+    "Azure Free Account": "fetch failed: URLError",
+    "Modal (serverless GPU credits)": "fetch failed: URLError",
+    "Replicate": "fetch failed: URLError",
+    "Cohere (trial key)": "fetch failed: URLError",
+    "Groq (free tier)": "fetch failed: URLError",
+    "Cerebras Cloud": "fetch failed: URLError",
+    "Hugging Face (Spaces CPU)": "fetch failed: URLError"
   },
   "anti_hallucination": "every offer carries a verbatim page quote, validated against the fetched text at extraction time; offers without a matching quote are dropped, never stored"
 }
