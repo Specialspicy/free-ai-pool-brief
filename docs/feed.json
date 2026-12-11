@@ -1,23 +1,24 @@
 {
   "schema_version": "1.0",
-  "generated_at": "2026-12-10T01:10:44.673170+00:00",
-  "period": "2026-12-10",
+  "generated_at": "2026-12-11T01:21:23.289229+00:00",
+  "period": "2026-12-11",
   "summary": {
     "providers_ok": 6,
     "providers_total": 6,
-    "catalog_models": 1736,
-    "free_now": 52,
-    "usable_now": 15,
+    "catalog_models": 1737,
+    "free_now": 51,
+    "usable_now": 14,
     "tally": {
-      "WORKING": 15,
+      "WORKING": 14,
       "BLOCKED": 3,
       "AT_CAPACITY": 3,
+      "DEAD": 1,
       "NEEDS_SIGNUP": 30,
       "NEW": 20,
       "IGNORED": 1
     },
-    "new_since_last": 14,
-    "gone_since_last": 0,
+    "new_since_last": 0,
+    "gone_since_last": 1,
     "degraded_snapshot": false
   },
   "providers": [
@@ -44,15 +45,15 @@
     },
     {
       "provider": "OpenRouter",
-      "status": "ok (475 models, 15 free)",
-      "models": 475,
-      "free": 15,
+      "status": "ok (474 models, 14 free)",
+      "models": 474,
+      "free": 14,
       "ok": true
     },
     {
       "provider": "Vercel AI Gateway",
-      "status": "ok (535 models, 7 free)",
-      "models": 535,
+      "status": "ok (537 models, 7 free)",
+      "models": 537,
       "free": 7,
       "ok": true
     },
@@ -104,16 +105,6 @@
       "out_per_1m": 0.0,
       "context": 1048576,
       "first_seen": "2026-11-14T23:19:51.286717+00:00"
-    },
-    {
-      "model": "liquid/lfm-3-1.7b:free",
-      "provider": "OpenRouter",
-      "tier": "WORKING",
-      "evidence": "live turn ok, reply='OK'",
-      "in_per_1m": 0.0,
-      "out_per_1m": 0.0,
-      "context": 262144,
-      "first_seen": "2026-11-14T23:19:51.305726+00:00"
     },
     {
       "model": "meta/muse-ember-1.1:free",
@@ -218,14 +209,14 @@
   ],
   "at_capacity": [
     {
-      "model": "particle-ai/particle-1:free",
+      "model": "liquid/lfm-3-1.7b:free",
       "provider": "OpenRouter",
       "tier": "AT_CAPACITY",
       "evidence": "HTTP 429 (rate/capacity, not dead)",
       "in_per_1m": 0.0,
       "out_per_1m": 0.0,
-      "context": 1048576,
-      "first_seen": "2026-11-14T23:19:51.313802+00:00"
+      "context": 262144,
+      "first_seen": "2026-11-14T23:19:51.305726+00:00"
     },
     {
       "model": "google/gemma-4-26b-a4b-it:free",
@@ -584,23 +575,10 @@
     }
   ],
   "changes": {
-    "new": [
-      "OpenRouter|google/gemma-4-26b-a4b-it:free",
-      "OpenRouter|google/gemma-4-31b-it:free",
-      "OpenRouter|google/lyria-3-clip-preview",
-      "OpenRouter|google/lyria-3-pro-preview",
-      "OpenRouter|liquid/lfm-3-1.7b:free",
-      "OpenRouter|meta/muse-ember-1.1:free",
-      "OpenRouter|nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
-      "OpenRouter|nvidia/nemotron-3-ultra-550b-a55b:free",
-      "OpenRouter|nvidia/nemotron-3.5-lightning:free",
-      "OpenRouter|nvidia/nemotron-3.5-super-vl:free",
-      "OpenRouter|openrouter/free",
-      "OpenRouter|particle-ai/particle-1:free",
-      "OpenRouter|recursive/flint-v1.1:free",
-      "OpenRouter|~recursive/flint-latest:free"
-    ],
-    "gone": []
+    "new": [],
+    "gone": [
+      "OpenRouter|particle-ai/particle-1:free"
+    ]
   },
   "actions": [
     "NEEDS_SIGNUP: free signup, no card needed -> 24 free models",
@@ -668,6 +646,11 @@
       "date": "2026-12-09",
       "free_total": 51,
       "usable_total": 6
+    },
+    {
+      "date": "2026-12-10",
+      "free_total": 52,
+      "usable_total": 15
     }
   ],
   "provenance": {

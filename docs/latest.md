@@ -1,9 +1,9 @@
-# Free AI Pool — verified daily brief (2026-12-10)
+# Free AI Pool — verified daily brief (2026-12-11)
 
-_Generated 2026-12-10T01:10:44.673170+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
+_Generated 2026-12-11T01:21:23.289229+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
 
 ## Today in one line
-**15 models answer for $0 right now** across 6/6 live catalogs (1736 models scanned). 14 newly free, 0 gone since the last run.
+**14 models answer for $0 right now** across 6/6 live catalogs (1737 models scanned). 0 newly free, 1 gone since the last run.
 
 ## Usable now (verified by live probe)
 
@@ -13,7 +13,6 @@ _Generated 2026-12-10T01:10:44.673170+00:00 · schema 1.0 · free-tier intellige
 | `cohere/north-mini-code:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `dots-studio/dots-3-note-preview:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `inclusionai/ling-3.2-flash:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
-| `liquid/lfm-3-1.7b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `meta/muse-ember-1.1:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
@@ -32,26 +31,13 @@ _Generated 2026-12-10T01:10:44.673170+00:00 · schema 1.0 · free-tier intellige
 - BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead
 - AT_CAPACITY: at capacity right now (3) - free but queued/429
 
-## Newly free since the last run
+## No longer free since the last run
 
-- `OpenRouter|google/gemma-4-26b-a4b-it:free`
-- `OpenRouter|google/gemma-4-31b-it:free`
-- `OpenRouter|google/lyria-3-clip-preview`
-- `OpenRouter|google/lyria-3-pro-preview`
-- `OpenRouter|liquid/lfm-3-1.7b:free`
-- `OpenRouter|meta/muse-ember-1.1:free`
-- `OpenRouter|nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
-- `OpenRouter|nvidia/nemotron-3-ultra-550b-a55b:free`
-- `OpenRouter|nvidia/nemotron-3.5-lightning:free`
-- `OpenRouter|nvidia/nemotron-3.5-super-vl:free`
-- `OpenRouter|openrouter/free`
 - `OpenRouter|particle-ai/particle-1:free`
-- `OpenRouter|recursive/flint-v1.1:free`
-- `OpenRouter|~recursive/flint-latest:free`
 
 ## Free but at capacity right now
 
-- `particle-ai/particle-1:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
+- `liquid/lfm-3-1.7b:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-26b-a4b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-31b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 
@@ -77,6 +63,7 @@ _Generated 2026-12-10T01:10:44.673170+00:00 · schema 1.0 · free-tier intellige
 | 2026-12-06 | 52 | 15 |
 | 2026-12-07 | 52 | 14 |
 | 2026-12-09 | 51 | 6 |
+| 2026-12-10 | 52 | 15 |
 
 ## Method (why this is not just a listings site)
 

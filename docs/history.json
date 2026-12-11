@@ -790,5 +790,69 @@
       "OpenRouter|thinkingmachines/inkling-2-small:free",
       "OpenRouter|~recursive/flint-latest:free"
     ]
+  },
+  {
+    "date": "2026-12-11",
+    "ts": "2026-12-11T01:21:23.288366+00:00",
+    "providers": {
+      "APInex": {
+        "models": 49,
+        "free": 23
+      },
+      "NVIDIA NIM": {
+        "models": 33,
+        "free": 0
+      },
+      "Nous Portal": {
+        "models": 414,
+        "free": 1
+      },
+      "OpenRouter": {
+        "models": 474,
+        "free": 14
+      },
+      "Vercel AI Gateway": {
+        "models": 537,
+        "free": 7
+      },
+      "Zenmux": {
+        "models": 230,
+        "free": 6
+      }
+    },
+    "free_total": 51,
+    "usable_total": 14,
+    "tally": {
+      "WORKING": 14,
+      "BLOCKED": 3,
+      "AT_CAPACITY": 3,
+      "DEAD": 1,
+      "NEEDS_SIGNUP": 30,
+      "NEW": 20,
+      "IGNORED": 1
+    },
+    "degraded": false,
+    "free_keys": [
+      "OpenRouter|baidu/ernie-5.5-flash-preview:free",
+      "OpenRouter|cohere/north-mini-code:free",
+      "OpenRouter|dots-studio/dots-3-note-preview:free",
+      "OpenRouter|google/gemma-4-26b-a4b-it:free",
+      "OpenRouter|google/gemma-4-31b-it:free",
+      "OpenRouter|google/lyria-3-clip-preview",
+      "OpenRouter|google/lyria-3-pro-preview",
+      "OpenRouter|inclusionai/ling-3.2-flash:free",
+      "OpenRouter|liquid/lfm-3-1.7b:free",
+      "OpenRouter|meta/muse-ember-1.1:free",
+      "OpenRouter|nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free",
+      "OpenRouter|nvidia/nemotron-3-ultra-550b-a55b:free",
+      "OpenRouter|nvidia/nemotron-3.5-lightning:free",
+      "OpenRouter|nvidia/nemotron-3.5-super-vl:free",
+      "OpenRouter|openrouter/free",
+      "OpenRouter|recursive/flint-v1.0:free",
+      "OpenRouter|recursive/flint-v1.1:free",
+      "OpenRouter|stealth/tinsel-alpha",
+      "OpenRouter|thinkingmachines/inkling-2-small:free",
+      "OpenRouter|~recursive/flint-latest:free"
+    ]
   }
 ]
