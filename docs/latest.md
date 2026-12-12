@@ -1,9 +1,9 @@
-# Free AI Pool — verified daily brief (2026-12-11)
+# Free AI Pool — verified daily brief (2026-12-12)
 
-_Generated 2026-12-11T01:21:23.289229+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
+_Generated 2026-12-12T01:26:01.037221+00:00 · schema 1.0 · free-tier intelligence, liveness-verified_
 
 ## Today in one line
-**14 models answer for $0 right now** across 6/6 live catalogs (1737 models scanned). 0 newly free, 1 gone since the last run.
+**15 models answer for $0 right now** across 6/6 live catalogs (1722 models scanned). 0 newly free, 0 gone since the last run.
 
 ## Usable now (verified by live probe)
 
@@ -13,6 +13,7 @@ _Generated 2026-12-11T01:21:23.289229+00:00 · schema 1.0 · free-tier intellige
 | `cohere/north-mini-code:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `dots-studio/dots-3-note-preview:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `inclusionai/ling-3.2-flash:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
+| `liquid/lfm-3-1.7b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `meta/muse-ember-1.1:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
 | `nvidia/nemotron-3-ultra-550b-a55b:free` | OpenRouter | **WORKING** | live turn ok, reply='OK' |
@@ -29,15 +30,10 @@ _Generated 2026-12-11T01:21:23.289229+00:00 · schema 1.0 · free-tier intellige
 - NEEDS_SIGNUP: free signup, no card needed -> 24 free models
 - NEEDS_SIGNUP: Nous Portal's standing free tier (`meituan/longcat-2.5:free`, `stealth/tinsel-alpha`, `stepfun/step-3.7-flash:free`, `tencent/hy4-flash:free`) needs a Portal login - 50 RPM / 500K tokens/min, no published daily cap; prompts are trainable data by default (Privacy Mode is opt-in and does not cover upstream hosts)
 - BLOCKED: listed free but refused from our egress (3) - retry, don't assume dead
-- AT_CAPACITY: at capacity right now (3) - free but queued/429
-
-## No longer free since the last run
-
-- `OpenRouter|particle-ai/particle-1:free`
+- AT_CAPACITY: at capacity right now (2) - free but queued/429
 
 ## Free but at capacity right now
 
-- `liquid/lfm-3-1.7b:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-26b-a4b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 - `google/gemma-4-31b-it:free` (OpenRouter) — HTTP 429 (rate/capacity, not dead)
 
@@ -64,6 +60,7 @@ _Generated 2026-12-11T01:21:23.289229+00:00 · schema 1.0 · free-tier intellige
 | 2026-12-07 | 52 | 14 |
 | 2026-12-09 | 51 | 6 |
 | 2026-12-10 | 52 | 15 |
+| 2026-12-11 | 51 | 14 |
 
 ## Method (why this is not just a listings site)
 

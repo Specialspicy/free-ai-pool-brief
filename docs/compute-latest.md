@@ -1,4 +1,4 @@
-# Free Compute — verified daily section (2026-12-11)
+# Free Compute — verified daily section (2026-12-12)
 
 | Provider | Offer | What's free | Card? | Auto-charge? | Quota / expiry |
 |---|---|---|---|---|---|
@@ -19,7 +19,8 @@
 | Azure Free Account | Azure Container Apps | 180,000 vCPU seconds, 360,000 GiB seconds, and 2 million requests | None | None | 180,000 vCPU seconds, 360,000 GiB seconds, and 2 million requests |
 | Azure Free Account | App Service | Up to 10 web or API apps with 1 GB storage and 1 hour per day | None | None | Up to 10 web or API apps with 1 GB storage and 1 hour per day |
 | Azure Free Account | Azure SQL Database | 100,000 vCore seconds of SQL database serverless usage per month with 32 GB of storage | None | None | 100,000 vCore seconds of SQL database serverless usage per month with 32 GB of storage |
-| Cohere (trial key) | Trial API key | API calls made from a Trial API key | None | None | — |
+| Azure Free Account | Azure Kubernetes Service (AKS) | Free cluster management | None | None | — |
+| Cohere (trial key) | Trial API Key | API calls | None | None | rate limited |
 | Google Cloud Free Tier | $300 free credit for new customers | $300 in free credit to try Google Cloud products | None | None | $300 |
 | Google Cloud Free Tier | Compute Engine e2-micro instance | 1 e2-micro instance per month | None | None | 1 e2-micro instance per month |
 | Google Cloud Free Tier | Cloud Storage Standard Storage | 5 GB-months Standard Storage | None | None | 5 GB-months Standard Storage |
@@ -28,10 +29,11 @@
 | Google Cloud Free Tier | Google Kubernetes Engine cluster | One Autopilot or Zonal cluster per month | None | None | One Autopilot or Zonal cluster per month |
 | Google Cloud Free Tier | Google Cloud Free Credit | $300 in free credit to try Google Cloud products | None | False | $300 in free credit |
 | Google Cloud Free Tier | Compute Engine Free Tier | 1 e2-micro instance per month | None | None | 1 e2-micro instance per month |
-| Google Cloud Free Tier | Cloud Run Free Tier | 2 million requests per month to run stateless containers, build apps, or host websites | None | None | 2 million requests per month |
+| Google Cloud Free Tier | Cloud Run Free Tier | 2 million requests per month to run stateless containers | None | None | 2 million requests per month |
 | Google Cloud Free Tier | Google Kubernetes Engine Free Tier | One Autopilot or Zonal cluster per month | None | None | One Autopilot or Zonal cluster per month |
 | Google Cloud Free Tier | Cloud Build Free Tier | 120 build-minutes per day | None | None | 120 build-minutes per day |
-| Google Cloud Free Tier | GKE Free Trial | GKE with full set of product capabilities for no fee | None | None | — · expires 90 days |
+| Google Cloud Free Tier | GKE Free Trial | GKE with the full set of product capabilities for 90 days for no fee | None | None | — · expires 90 days |
+| Google Cloud Free Tier | Google Cloud $300 Free Credit | $300 in free credit to try Google Cloud products | None | False | $300 in free credit |
 | Modal (serverless GPU credits) | Starter plan monthly free credits | $30/month in free compute credits | None | None | $30 / month |
 | Modal (serverless GPU credits) | Team plan monthly free credits | $100/month in free compute credits | None | None | $100 / month |
 | Modal (serverless GPU credits) | Starter free network egress | 1 TiB per month of free network egress and 1 TiB/mo free volume storage on the Starter plan | None | None | 1 TiB / month · expires monthly |
